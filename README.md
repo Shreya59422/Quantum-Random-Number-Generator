@@ -263,7 +263,7 @@ Overall, the project provided practical experience with quantum computing fundam
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [Matplotlib Documentation](https://matplotlib.org/stable/)
 
-**AI Assistance Acknowledgement:** AI tools were used to assist with learning, code explanations, debugging, and documentation preparation. The project implementation, testing, and understanding of the concepts were carried out as part of the internship work.
+
 
 ---
 
